@@ -1,6 +1,6 @@
 # Welcome to the PostQode Wiki
 
-PostQode is an AI assistant for VSCode that can use your CLI and Editor to help with complex software development tasks. This wiki serves as a central hub for information about PostQode, its features, and how to use it effectively.
+Revolutionize your development workflow with cutting-edge AI Agents designed to enhance software quality and boost productivity - featuring purpose-built solutions for API testing, web app testing, and unit testing.
 
 ## Prerequisites
 
