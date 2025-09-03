@@ -9,7 +9,7 @@ This page contains solutions to common issues you might encounter while using Po
 **Symptoms**: PostQode sidebar doesn't appear or extension fails to activate.
 
 **Solutions**:
-1. Ensure you're using a supported version of VSCode (1.70.0 or higher)
+1. Ensure you're using a supported version of VSCode (1.102.0 or higher)
 2. Restart VSCode completely
 3. Check the VSCode Developer Console (Help → Toggle Developer Tools) for error messages
 4. Disable other AI assistant extensions that might conflict
