@@ -1,112 +1,68 @@
-# PostQode Community Wiki
+# Welcome to the PostQode Wiki
 
-Welcome to the PostQode Community documentation hub! This comprehensive wiki contains guides, troubleshooting resources, and best practices to help you maximize PostQode's AI-assisted development capabilities.
+PostQode is an AI assistant for VSCode that can use your CLI and Editor to help with complex software development tasks. This wiki serves as a central hub for information about PostQode, its features, and how to use it effectively.
 
-## 📚 Available Pages
+## Prerequisites
 
-### Getting Started
-- [**Home**](Home.md) - Welcome page, prerequisites, and overview of PostQode
-- [**Setting Up Git for PostQode Checkpoints**](Installing-Git-for-Checkpoints.md) - Complete guide to configuring Git for automatic checkpoint functionality
+Before installing and using PostQode, ensure your system meets the following requirements:
 
-### Troubleshooting Guides
-- [**General Troubleshooting**](Troubleshooting.md) - Solutions to common PostQode issues across all platforms
-- [**Shell Integration Unavailable**](Shell-Integration-Unavailable.md) - Resolve terminal and shell integration problems
-- [**PowerShell Recognition Issues**](PowerShell-is-not-recognized-as-an-internal-or-external-command.md) - Fix Windows PowerShell command execution problems
-- [**Code Truncation Issues**](PostQode-Deleting-Code-with-rest-of-code-here-Comments.md) - Prevent and recover from code truncation with placeholder comments
+### Required Components
 
-## 🎯 Quick Navigation
+#### ✅ Node.js (>= 20)
+- **Required for:** browser-execution
+- **Minimum version:** 20.0.0
+- **Recommended:** Latest LTS version
+- Download from [nodejs.org](https://nodejs.org/)
 
-**New to PostQode?** Start with the [Home](Home.md) page for an overview and getting started guide.
+#### ✅ Git
+- **Required for:** Version control and checkpoints
+- **Minimum version:** 2.0.0
+- Download from [git-scm.com](https://git-scm.com/)
 
-**Having Issues?** Check our [General Troubleshooting](Troubleshooting.md) page first, then browse specific issue guides.
+#### ✅ npm
+- **Required for:** Package management and browser-execution
+- **Minimum version:** 8.0.0
+- **Note:** Typically installed with Node.js
 
-**Setup Problems?** Visit our platform-specific guides for [Git setup](Installing-Git-for-Checkpoints.md) and [shell integration](Shell-Integration-Unavailable.md).
+#### ✅ VS Code (>= 1.102)
+- **Required for:** PostQode extension host
+- **Minimum version:** 1.102.0
+- Download from [code.visualstudio.com](https://code.visualstudio.com/)
 
-## 🔧 What You'll Find Here
+#### ✅ Git Extension for VS Code
+- **Required for:** Git integration within VS Code
+- **Note:** Usually pre-installed with VS Code
+- If missing, install from VS Code Extensions marketplace
 
-This wiki provides:
+### Optional Components
 
-### Setup & Configuration
-- Step-by-step installation guides
-- Platform-specific instructions (Windows, macOS, Linux)
-- Environment configuration tips
-- Integration setup procedures
+#### 🐳 Docker
+- **Required for:** Advanced browser-execution features
+- **Minimum version:** 20.0.0
+- Download from [docker.com](https://www.docker.com/)
 
-### Troubleshooting & Support
-- Common error solutions
-- Platform-specific issue resolution
-- Advanced debugging techniques
-- Recovery procedures
+### Supported Operating Systems
 
-### Best Practices
-- Optimal usage patterns
-- Performance optimization tips
-- Code safety guidelines
-- Workflow recommendations
+- **Windows:** Windows 10/11 (x64, ARM64)
+- **macOS:** macOS 10.15+ (Intel, Apple Silicon)
+- **Linux:** Ubuntu 18.04+, Debian 10+, CentOS 8+, Fedora 32+
 
-## 🤝 Contributing to the Wiki
+## Getting Started
 
-We welcome and encourage community contributions! Here's how you can help:
+1. Verify all prerequisites are installed and meet minimum version requirements.
+2. Install the PostQode extension from the [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=postqode.postqode).
+3. Configure your preferred API provider in the extension settings.
+4. Open the PostQode sidebar panel and start interacting with your AI assistant.
 
-### How to Contribute
-1. **Fork** the [PostQode Community repository](https://github.com/postqode/postqode-community)
-2. **Edit** wiki files in the `wiki/` directory
-3. **Improve** existing content or add new guides
-4. **Submit** a pull request with clear descriptions
-5. **Collaborate** with our team during the review process
+## Useful Links
 
-### What We're Looking For
-- **Corrections** to existing documentation
-- **New troubleshooting scenarios** and solutions
-- **Platform-specific guidance** for different operating systems
-- **User experience improvements** and clarity enhancements
-- **Additional use cases** and examples
+- [Feature Requests](https://github.com/postqode/postqode-community/issues)
+- [Join our Discord](https://discord.gg/7wyy3tF2HT)
 
-## 🆘 Getting Support
+## Contributing
 
-### Community Resources
-- **🐛 Issues**: Report bugs or request features in our [GitHub Issues](https://github.com/postqode/postqode-community/issues)
-- **💬 Discord**: Join real-time discussions in our [Discord server](https://discord.gg/7wyy3tF2HT)
-- **📖 Documentation**: Browse additional resources at [PostQode Docs](https://docs.postqode.com)
-
-### When Reporting Issues
-Please include:
-- Your operating system and version
-- PostQode extension version
-- VSCode/Cursor version
-- Detailed steps to reproduce the issue
-- Error messages or screenshots
-- What you expected vs. what actually happened
-
-## 📋 Wiki Standards
-
-Each wiki page follows our consistent structure:
-
-### Page Organization
-- **Clear headings** and logical flow
-- **Step-by-step instructions** with numbered lists
-- **Platform-specific sections** when applicable
-- **Code examples** with proper formatting
-- **Troubleshooting checklists** for verification
-- **Related pages** for cross-reference
-
-### Content Guidelines
-- **Comprehensive** yet easy to follow
-- **Tested solutions** with verified steps
-- **Multiple approaches** when applicable
-- **Safety warnings** for potentially risky operations
-- **Community links** for additional support
-
-## 🚀 Help Us Improve
-
-Your feedback and contributions make PostQode better for everyone! Whether you're:
-- **Fixing typos** or improving clarity
-- **Adding new solutions** you've discovered
-- **Sharing platform-specific tips** from your experience
-- **Suggesting new topics** that should be covered
-
-Every contribution helps build a stronger community resource.
+We welcome contributions to PostQode! Check out our [open issues](https://github.com/postqode/postqode-community/issues) or join our [Discord](https://discord.gg/7wyy3tF2HT) to get involved.
 
 ---
 
-**Happy coding with PostQode!** 🎉
+Explore the sidebar for more detailed information on specific topics and troubleshooting guides.
